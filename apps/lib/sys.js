@@ -34,6 +34,7 @@
     { id: 'big',        name: 'big',                 color: '#f5efe6', desc: 'The one big thing.' },
     { id: 'billy',      name: 'billy',               color: '#f6f3ec' },
     { id: 'breath',     name: 'Wim Hof Method',      color: '#0a0a0a', desc: 'Guided breathing.' },
+    { id: 'calcutta',   name: 'Calcutta',            color: '#0f6b4b', desc: 'The pool tournament player auction, from your phone. The clock keeps it moving.' },
     { id: 'celebration',name: 'Celebration',         color: '#f4ede0', desc: '31-day devotional on security in Christ.' },
     { id: 'clean',      name: 'Cleaning Checklist',  color: '#f5f5f7', desc: 'Home cleaning checklist.' },
     { id: 'cup',        name: 'World Cup',            color: '#0b8a43', desc: 'Spoiler-safe World Cup companion: matches, key players, bracket.' },
