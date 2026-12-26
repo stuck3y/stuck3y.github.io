@@ -1,5 +1,5 @@
 // Ranch Master service worker (from /apps/lib/sw-app.js). Bump CACHE when any file changes.
-const CACHE = 'app-ranch-v1';
+const CACHE = 'app-ranch-v2';
 const PREFIX = CACHE.slice(0, CACHE.lastIndexOf('-') + 1); // this app's caches only
 const SHELL = [
   './',
@@ -10,6 +10,7 @@ const SHELL = [
   './cover.webp',
   './sheet-a.webp',
   './sheet-b.webp',
+  './baron-bleu.webp',
 ];
 
 self.addEventListener('install', (event) => {
