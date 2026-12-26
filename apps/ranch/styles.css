@@ -669,3 +669,26 @@ main {
   display: block;
   text-decoration: none;
 }
+.threat {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+}
+.threat img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid #152016;
+}
+@media (max-width: 650px) {
+  .threat {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  .threat {
+    grid-template-columns: 70mm minmax(0, 1fr);
+    break-inside: avoid;
+  }
+}
