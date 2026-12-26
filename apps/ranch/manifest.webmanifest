@@ -1,0 +1,23 @@
+{
+  "name": "Ranch Master",
+  "short_name": "Ranch",
+  "description": "Volume 1: The Infinite Ranch. A comic.",
+  "scope": "/apps/ranch/",
+  "start_url": "/apps/ranch/?source=pwa",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0c100d",
+  "background_color": "#0c100d",
+  "categories": [
+    "entertainment",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "../icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
